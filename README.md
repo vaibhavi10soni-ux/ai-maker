@@ -1,3 +1,5 @@
+# made by mexicon ai coming soon 
+
 big big there is no limits for making your gpt it can be as large all you want and dataset url you can chnage as you want 
 # ~1M Parameter Character-Level GPT Trainer (CPU Edition')
 

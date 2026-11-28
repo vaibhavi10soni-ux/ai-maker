@@ -3,7 +3,7 @@
 big big there is no limits for making your gpt it can be as large all you want and dataset url you can chnage as you want 
 # ~1M Parameter Character-Level GPT Trainer (CPU Edition')
 
-A standalone, beginner-friendly PyTorch implementation of a decoder-only Transformer (~1M parameters) inspired by Andrej Karpathy's `nanoGPT`, complete with training, checkpoint saving/loading, and an interactive CLI chat/sampling loop.
+A standalone, beginner-friendly PyTorch implementation of a decoder-only Transformer (~1M parameters) complete with training, checkpoint saving/loading, and an interactive CLI chat/sampling loop.
 
 ## Features
 - **Decoder-Only Transformer (`llm4.py`):** Pre-norm blocks (`LayerNorm`, `CausalSelfAttention`, `GELU` `MLP`), causal attention mask, weight tying (`wte.weight = lm_head.weight`), and scaled residual initialization.
